@@ -1,0 +1,76 @@
+.boldonse-regular {
+  font-family: "Boldonse", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+/* Изменение цвета и размера текста заголовка */
+.masthead {
+  background-color: rgb(19, 19, 19); /* Цвет фона */
+}
+.navbar-brand {
+  font-family: "Boldonse", system-ui; /* Укажите нужный шрифт */
+  font-size: 24px; /* Размер шрифта */
+  font-weight: 200; /* Толщина шрифта */
+  color: #000000; /* Цвет текста (например, чёрный) */
+}
+
+.inter-uniquifier {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.nav-link {
+  font-family: "inter-uniquifier", sans-serif; /* Укажите нужный шрифт */
+  font-size: 20px; /* Размер шрифта */
+  font-weight: thin; /* Толщина шрифта */
+  color: #000000; /* Цвет текста (например, чёрный) */
+}
+
+.navbar-brand {
+  color: #000000 !important; /* Чёрный цвет текста */
+}
+
+.masthead h1 {
+  color: white !important; /* черный цвет текста */
+  font-size: 50px !important; /* размер шрифта */
+}
+
+
+/* Перемещение логотипа */
+.masthead .container {
+  min-height: 800px; /* Минимальная высота */
+  height: auto; /* Автоматическая высота */
+  color: #ffffff; /* Цвет текста */
+  background-color: rgb(19, 19, 19)
+}
+
+.masthead .container img {
+  position: relative;
+  top: 160px; /* Сдвиг вниз */
+  left: 10px; /* Сдвиг вправо */
+  width: 320px; /* Ширина логотипа */
+}
+
+.masthead h1 {
+  position: relative;
+  top: 180px; /* Сдвиг вниз */
+  left: 20px; /* Сдвиг вправо */
+}
+.masthead p {
+  position: relative;
+  top: 190px; /* Сдвиг вниз */
+  left: 20px; /* Сдвиг вправо */
+  font-size: 30px; /* Размер шрифта */}
+
+#portfolio h2 {
+  margin-top: 30px;
+  margin-bottom: 30px;
+  font-size: 50px;
+}
+
+#portfolio .row .col-md-4:nth-child(2) .img-fluid {
+  width: 395px; /* Увеличение ширины центральной фотографии */
+  height: auto; /* Сохранение пропорций */
+}
